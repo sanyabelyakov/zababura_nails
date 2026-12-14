@@ -1,0 +1,11 @@
+{
+  "name":"NOIR NAILS — кабинет мастера",
+  "short_name":"NOIR NAILS",
+  "description":"Календарь записей, финансы и клиентская база мастера маникюра",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#111116",
+  "theme_color":"#111116",
+  "orientation":"portrait"
+}
